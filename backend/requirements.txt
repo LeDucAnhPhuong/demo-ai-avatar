@@ -1,3 +1,5 @@
+livekit-plugins-turn-detector
+livekit-plugins-silero
 livekit-agents
 livekit-plugins-openai
 livekit-plugins-noise-cancellation
@@ -9,3 +11,4 @@ tzdata
 flask[async]
 flask
 flask-cors
+livekit-agents[cartesia]~=1.2
